@@ -19,3 +19,13 @@ dist/
 backend/.github/
 backend/docker-compose.yml
 frontend/AGENTS.md
+
+# editor and AI-assistant files
+.claude/
+CLAUDE.md
+.lovable/
+.cursor/
+.windsurf/
+.aider*
+.vscode/
+.idea/
