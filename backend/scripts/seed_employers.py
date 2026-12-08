@@ -100,7 +100,7 @@ EXAMPLES: list[dict[str, Any]] = [
     # is appended to each location, so Kenyan postings are flagged and the rest are secondary.
     {"name": "Absa Bank Kenya", "slug": "absa-bank", "careers_url": "https://www.absa.africa/careers/",
      "ats_type": AtsType.workday, "ats_identifier": "absa.wd3.myworkdayjobs.com/absa/ABSAcareersite",
-     "country": "Kenya", "is_active": True},
+     "country": "Kenya", "is_active": True, "selector_config": {"search_text": "Kenya"}},
     # Britam's careers run on Oracle Taleo (careers section "ke"); verified 2026-10-12.
     # Equity's own site is behind bot protection, but its vacancies are on Oracle Taleo
     # (careers section "ext_new"); host and section read from the saved search page and
@@ -327,7 +327,7 @@ EXAMPLES: list[dict[str, Any]] = [
     # link (ASP.NET postbacks), so the advert number becomes the job's URL fragment.
     {"name": "Public Service Commission of Kenya (PSCK jobs)", "slug": "psck-jobs",
      "careers_url": "https://www.psckjobs.go.ke/ActiveJobsAdverts.aspx",
-     "ats_type": AtsType.generic_html, "country": "Kenya", "is_active": True,
+     "ats_type": AtsType.generic_html, "country": "Kenya", "is_active": False,
      "selector_config": {"item_selector": "tr:not([style])", "title_selector": "td:nth-child(3)",
                          "department_selector": "td:nth-child(5)",
                          "employment_type_selector": "td:nth-child(8)",
