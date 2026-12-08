@@ -1,0 +1,175 @@
+# Job-hunt profile: what counts as "my kind of job". Edit freely; nothing here needs a code
+# change. Patterns are case-insensitive regular expressions (use '...' literal strings so
+# backslashes stay as written). Override the whole file with JOBRADAR_HUNT_PROFILE_PATH.
+
+[location]
+# Places treated as Nairobi (higher rank than "elsewhere in Kenya").
+nairobi = ["nairobi", "westlands", "upper hill", "karen", "kilimani", "industrial area",
+           "parklands", "lavington", "kileleshwa", "head office", "headquarters", "\\bhq\\b"]
+
+# ---- role groups, most specific first (group 6 is the catch-all); a title match decides the group -------------
+[[category]]
+id = 1
+name = "Java Backend Development"
+title = ['\bjava\b', 'spring\s*boot', '\bback[- ]?end\b', '\bapi (developer|engineer)\b', 'backend systems']
+
+[[category]]
+id = 2
+name = "RPA and Automation"
+title = ['\brpa\b', '(?<!workflow )automation (engineer|developer)', 'intelligent automation', 'process automation',
+         'power automate', 'uipath', 'blue prism', 'automation anywhere', 'automation platform']
+
+[[category]]
+id = 3
+name = "Systems Integration and Enterprise Solutions"
+title = ['integration (engineer|developer|specialist)', 'systems? integration', 'middleware',
+         'enterprise (solutions|applications?)', 'application integration', 'api integration',
+         '(solutions?|enterprise|software|systems?|integration|application|technical|data) architect',
+         'solutions?.{0,20}architecture']
+
+[[category]]
+id = 4
+name = "Workflow and Platform Engineering"
+title = ['workflow', 'orchestration', 'platform (software )?engineer', 'backend platform',
+         'internal tools', 'business applications?']
+
+[[category]]
+id = 5
+name = "Financial Systems and Payments"
+title = ['(payments?|reconciliation|settlement|transaction processing|banking applications?|financial software|core banking|fintech).*(engineer|developer|software|systems)',
+         '(engineer|developer|software).*(payments?|reconciliation|settlement|banking|fintech)',
+         '(finance|financial|treasury) systems']
+
+[[category]]
+id = 7
+name = "AI and Applied Engineering"
+title = ['\b(ai|ml|llm|genai|gen ai)\b.{0,30}(engineer|developer|architect|scientist|researcher|programmer)',
+         '(engineer|developer|architect|scientist)\b.{0,25}\b(ai|ml|llm|genai)\b',
+         'machine learning', 'artificial intelligence (engineer|developer|architect|scientist)',
+         'deep learning', '\bmlops\b', '\bllmops\b', 'applied (ai|ml|scientist|science)',
+         'prompt engineer', 'generative ai', 'agentic', '\bnlp\b', 'computer vision',
+         'ai (application|integration|platform|solutions?|software|automation)']
+
+[[category]]
+id = 8
+name = "Data Engineering and Analytics Engineering"
+title = ['data (engineer|platform|architect|scientist|developer|pipeline)', 'analytics engineer',
+         '\betl\b', 'big data', 'data warehous', 'data lake', 'lakehouse', 'databricks', 'snowflake',
+         '\bbi (developer|engineer)', 'business intelligence (developer|engineer)',
+         'database (engineer|developer|architect)', '\bdba\b']
+
+[[category]]
+id = 9
+name = "Cloud, DevOps and Reliability"
+title = ['\bdevops\b', 'devsecops', 'cloud (engineer|architect|developer|platform)',
+         'site reliability', '\bsre\b', 'infrastructure engineer', 'platform reliability',
+         'release engineer', 'kubernetes', 'build (and|&) release']
+
+[[category]]
+id = 10
+name = "Software Quality and Test Automation"
+title = ['test automation', '\bsdet\b', '\bqa (engineer|automation|developer)',
+         'quality (assurance )?engineer', 'software (tester|test engineer)',
+         'automation (tester|test)', 'performance (test|engineer)']
+
+[[category]]
+id = 11
+name = "Security Engineering"
+title = ['(application|software|product|cloud|devops|api) security (engineer|developer|architect)',
+         'security (software )?(engineer|developer|architect)', '\bappsec\b', 'secure (software|coding)']
+
+[[category]]
+id = 12
+name = "Full-Stack and Mobile Development"
+title = ['full[- ]?stack', 'mobile (app(lication)? )?(developer|engineer)',
+         '(android|ios|flutter|react native) (developer|engineer)', '\bflutter\b']
+
+[[category]]
+id = 13
+name = "Technical Leadership and Architecture"
+title = ['engineering manager', 'tech(nical)? lead', 'software architect', 'principal (software )?(engineer|developer)',
+         'staff (software )?engineer', 'head of (engineering|technology|software)',
+         '(software|technology|engineering) (director|manager)', '\bcto\b']
+
+[[category]]
+id = 6
+name = "Related Software Engineering"
+title = ['software (engineer|developer)', 'application developer', 'systems developer',
+         'technical solutions engineer', 'production (software )?engineer', '\bdeveloper\b',
+         'programmer', 'solutions? engineer',
+         'data (engineer|platform)',
+         '\bdevops\b',
+         'cloud engineer',
+         'site reliability',
+         'database (engineer|developer|administrator)',
+         'systems? analyst',
+         'test automation',
+         '\bqa (engineer|automation)']
+
+# ---- technology detection (priority tech raises the score, others are only listed) ----------
+[tech.priority]
+"Java" = ['\bjava\b']
+"Spring Boot" = ['spring\s*boot', 'springboot']
+"Spring" = ['\bspring (framework|mvc|security|data|cloud)\b']
+"REST APIs" = ['\brest(ful)?\b', '\brest apis?\b']
+"PostgreSQL" = ['postgres(ql)?']
+"Microservices" = ['micro-?services?']
+"RPA" = ['\brpa\b', 'robotic process automation']
+"UiPath" = ['uipath']
+"Power Automate" = ['power automate']
+"Selenium" = ['selenium']
+"Temporal" = ['\btemporal\b']
+"Workflow automation" = ['workflow (automation|engine|orchestration)', 'camunda', 'bpmn']
+"Payments" = ['payments? (systems?|processing|gateway|platform|integration|switch|engine)', 'reconciliation systems?', 'card processing', 'iso ?8583', 'mobile money', 'm-?pesa']
+
+[tech.other]
+"Kafka" = ['\bkafka\b']
+"RabbitMQ" = ['rabbitmq']
+"Docker" = ['\bdocker\b']
+"Kubernetes" = ['kubernetes', '\bk8s\b']
+"SQL" = ['\bsql\b', 'oracle db', 'mysql', 'sql server']
+"Python" = ['\bpython\b']
+".NET" = ['\.net\b', 'c#']
+"SOAP / XML" = ['\bsoap\b', '\bwsdl\b']
+"AWS" = ['\baws\b']
+"Azure" = ['\bazure\b']
+"Git / CI-CD" = ['\bgit\b', 'ci/?cd', 'jenkins']
+"JavaScript" = ['javascript', 'typescript']
+"React" = ['\breact(\.js|js)?\b']
+
+# Tools that recur in Kenyan banking / insurance postings. They are not "priority" for your
+# role score; they only feed the skills summary on the dashboard.
+[tech.business]
+"Excel" = ['\bexcel\b']
+"Power BI" = ['power ?bi']
+"Tableau" = ['\btableau\b']
+"SAP" = ['\bsap\b']
+"Oracle" = ['\boracle\b']
+"R / STATA" = ['\bstata\b', '\bR programming\b']
+"Core banking" = ['core[- ]banking', 'temenos', 'flexcube', 'finacle']
+
+[skills]
+# A sentence containing one of these marks the skills in it as "added advantage".
+advantage_phrases = ['added advantage', 'an advantage', 'is an advantage', 'will be an advantage',
+                     'preferred', 'nice to have', 'a plus', 'desirable', 'would be beneficial',
+                     'good to have']
+
+# ---- exclusions ---------------------------------------------------------------------------
+[exclude]
+# Title says frontend / React and no backend term: filtered out.
+frontend_title = ['\bfront[- ]?end\b', '\breact(\.js)?\b', '\bangular\b', '\bvue\b', 'ui\s*/\s*ux', '\bweb designer\b']
+# Only trusted in the title / employment-type field, or as explicit phrases in the text.
+contract_field = ['contract', 'fixed[- ]?term', 'temporary', 'intern(ship)?\b', 'attachment', 'freelance',
+                  'casual', '\bconsultancy\b', '(individual|short[- ]term|independent|external) consultant', 'graduate trainee', 'trainee']
+contract_text = ['fixed[- ]?term contract', 'contract (position|role|basis|of \d+)', '\d+ ?(months?|years?) contract',
+                 'temporary (position|role|basis)', 'internship programme', 'attachment programme']
+remote_only = ['fully remote', 'remote[- ]only', '100% remote', 'work from home', 'remote position']
+on_site = ['on[- ]?site', 'in[- ]office', 'office[- ]based', 'based in (our )?office']
+hybrid = ['\bhybrid\b']
+permanent = ['permanent', 'full[- ]?time', 'indefinite']
+
+[verification]
+# Seen on the employer's official listing within this many days counts as "checked recently".
+recently_seen_days = 3
+# Without a published deadline, a posting older than this cannot be confirmed as still open.
+max_age_without_deadline_days = 90

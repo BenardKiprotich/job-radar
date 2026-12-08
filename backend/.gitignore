@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+logs/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+dist/
+
+# AI evaluation: your labelled pairs quote your CV; results are local
+eval/pairs.json
+eval/results/

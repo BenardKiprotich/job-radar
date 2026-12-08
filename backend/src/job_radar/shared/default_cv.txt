@@ -1,0 +1,41 @@
+SAMPLE CV (fictional). Replace it with your own under Settings, then press Save. Job Radar compares job adverts with this text, locally on your machine.
+
+PROFILE
+Software engineer with five years of experience building Java and Spring Boot backend systems for retail banking and payments. Designs REST APIs, event-driven integrations and reporting pipelines, and takes services from data model through production rollout. Comfortable on both sides of the stack, with React and TypeScript front ends, and works closely with business analysts and QA engineers in Agile teams.
+
+SKILLS
+• Languages and frameworks: Java 17/21, Spring Boot 3, Spring Security, Spring Data JPA, Python, React with TypeScript.
+• Data and storage: PostgreSQL, MySQL, Redis, SQL tuning, Flyway migrations, batch processing of large CSV and Excel files.
+• Integration: REST and webhooks, Apache Kafka, RabbitMQ, idempotent and retry-safe API design, OAuth2 and role-based access control.
+• Platform and delivery: Docker, Linux, GitHub Actions, Gradle and Maven, DEV, UAT and PROD releases, Prometheus and Grafana dashboards.
+• Engineering practice: JUnit and Testcontainers, code review, trunk-based development, documentation that other teams can follow.
+
+PROFESSIONAL EXPERIENCE
+Senior Software Engineer | Example Bank Ltd | Jan 2023 - Present
+• Built the payment-notification service for a mobile banking app: Spring Boot, Kafka and PostgreSQL, handling about 400,000 messages a day with retries and a dead-letter queue.
+• Designed a reconciliation job that matches card-settlement files against ledger entries and classifies exceptions, cutting a four-hour manual check to under fifteen minutes.
+• Exposed service metrics to Prometheus, built Grafana dashboards for latency and error rates, and set up email alerts for the on-call team.
+• Wrote the deployment scripts that back up the database, start the new version, run a health check and roll back automatically on failure.
+• Mentored two junior developers and wrote the onboarding guide for the platform team.
+
+Software Developer | Sample Payments Ltd | Feb 2021 - Dec 2022
+• Developed Java services and REST APIs for a merchant payment gateway used by about 2,000 businesses.
+• Built a React and TypeScript dashboard for merchants to track transactions and download statements.
+• Wrote unit and integration tests, raising coverage of the core payment module from 40 to 85 percent.
+• Took part in design reviews, sprint planning, production support and release preparation.
+
+KEY PROJECTS
+Merchant Statement Generator
+Java, Spring Boot, PostgreSQL, Docker
+• Generates monthly statements as PDF and CSV for thousands of merchants, scheduled through a queue so that failures are retried without producing duplicates.
+
+Internal Feature-Flag Service
+Spring Boot, Redis, React
+• A small service and admin screen that lets product teams switch features on for chosen customer groups without a deployment.
+
+EDUCATION
+BSc Computer Science | Example University | 2016 - 2020
+
+CERTIFICATIONS
+• Spring Professional, practice course certificate
+• Docker fundamentals, online course

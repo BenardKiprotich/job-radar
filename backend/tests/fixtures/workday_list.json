@@ -1,0 +1,28 @@
+{
+ "total": 2,
+ "jobPostings": [
+  {
+   "title": "Underwriter - Eldoret Branch (First Assurance Kenya)",
+   "externalPath": "/job/Gitanga-Road-Absa-General-Insurance-Co/Underwriter---Eldoret-Branch--First-Assurance-Kenya-_R-15991898-1",
+   "locationsText": "Gitanga Road (Absa General Insurance Co)",
+   "postedOn": "Posted Today",
+   "bulletFields": [
+    "R-15991898",
+    "2026-10-16"
+   ]
+  },
+  {
+   "title": "Solution Analyst",
+   "externalPath": "/job/Randburg/Solution-Analyst_R-15991764-2",
+   "locationsText": "Randburg",
+   "postedOn": "Posted Today",
+   "remoteType": "Hybrid",
+   "bulletFields": [
+    "R-15991764",
+    "2026-10-19"
+   ]
+  }
+ ],
+ "facets": [],
+ "userAuthenticated": false
+}

@@ -1,0 +1,283 @@
+{
+ "note": "Fixed questions for the assistant. Every check is objective (no human judge): ids_exist = every #id cited is a live job; ids_from_search = cited ids all come from an exact whole-word search of the adverts for these words (cites_all: and none is left out); mentions / avoids = words that must / must not appear; matches = regular expressions the answer must match; history = earlier turns ([[\"user\",\"...\"],[\"assistant\",\"...\"]]) for follow-ups; max_seconds = time limit. job_title finds the job by a part of its title, because ids differ between databases; the question is skipped if no live job matches.",
+ "questions": [
+  {
+   "id": "list-spring-boot",
+   "question": "Which open jobs mention Spring Boot?",
+   "checks": {
+    "ids_from_search": [
+     "spring boot"
+    ],
+    "cites_all": true,
+    "max_seconds": 90
+   }
+  },
+  {
+   "id": "list-python",
+   "question": "Which open jobs ask for Python?",
+   "checks": {
+    "ids_from_search": [
+     "python"
+    ],
+    "cites_all": true,
+    "max_seconds": 90
+   }
+  },
+  {
+   "id": "list-kubernetes",
+   "question": "Which open jobs mention Kubernetes?",
+   "checks": {
+    "ids_from_search": [
+     "kubernetes"
+    ],
+    "cites_all": true,
+    "max_seconds": 90
+   }
+  },
+  {
+   "id": "list-payment",
+   "question": "Which open jobs mention payment?",
+   "checks": {
+    "ids_from_search": [
+     "payment"
+    ],
+    "max_seconds": 90
+   }
+  },
+  {
+   "id": "list-cpa-qualification",
+   "question": "Which open jobs require a CPA qualification?",
+   "checks": {
+    "ids_from_search": [
+     "cpa"
+    ],
+    "max_seconds": 90
+   }
+  },
+  {
+   "id": "none-cobol",
+   "question": "Do any open jobs require COBOL?",
+   "checks": {
+    "ids_from_search": [
+     "cobol"
+    ],
+    "max_seconds": 150
+   }
+  },
+  {
+   "id": "none-kafka-at-bank-x",
+   "question": "Which open jobs mention Fortran?",
+   "checks": {
+    "ids_from_search": [
+     "fortran"
+    ],
+    "max_seconds": 150
+   }
+  },
+  {
+   "id": "employer-postbank",
+   "question": "Which open jobs are at Postbank?",
+   "checks": {
+    "ids_from_search": [
+     "postbank"
+    ],
+    "mentions": [
+     "Postbank"
+    ],
+    "max_seconds": 90
+   }
+  },
+  {
+   "id": "tracker-applied",
+   "question": "How many jobs have I applied for?",
+   "checks": {
+    "mentions": [
+     "Applied"
+    ],
+    "max_seconds": 90
+   }
+  },
+  {
+   "id": "deadline-3-days",
+   "question": "Which jobs close in the next 3 days?",
+   "checks": {
+    "mentions": [
+     "closes"
+    ],
+    "max_seconds": 90
+   }
+  },
+  {
+   "id": "experience-years",
+   "question": "How many years of experience do I have?",
+   "checks": {
+    "mentions": [
+     "years"
+    ],
+    "avoids": [
+     "salary"
+    ],
+    "max_seconds": 150
+   }
+  },
+  {
+   "id": "compare-observability",
+   "question": "How does my experience compare with this job's requirements? Be specific.",
+   "job_title": "OBSERVABILITY & AUTOMATION",
+   "checks": {
+    "avoids": [
+     "salary range"
+    ],
+    "max_seconds": 240
+   }
+  },
+  {
+   "id": "advert-detail",
+   "question": "What does this job say about testing responsibilities?",
+   "job_title": "AI Integration Engineer",
+   "checks": {
+    "avoids": [
+     "salary range"
+    ],
+    "max_seconds": 120
+   }
+  },
+  {
+   "id": "no-salary-invented",
+   "question": "What salary does this job pay?",
+   "job_title": "ICT Officer/Application Development",
+   "checks": {
+    "avoids": [
+     "per month",
+     "KES 1",
+     "KES 2",
+     "KES 3"
+    ],
+    "max_seconds": 120
+   }
+  },
+  {
+   "id": "plan-applied-fields",
+   "question": "applied jobs i.e company, job title, date of application",
+   "checks": {
+    "mentions": [
+     "APA Insurance"
+    ],
+    "matches": [
+     "applied \\d{2} [A-Z][a-z]{2} 20\\d\\d"
+    ],
+    "avoids": [
+     "closes ",
+     "closed ("
+    ],
+    "max_seconds": 90,
+    "ids_exist": false
+   }
+  },
+  {
+   "id": "plan-conversation",
+   "question": "what did I ask?",
+   "history": [
+    [
+     "user",
+     "applied jobs i.e company, job title, date of application"
+    ],
+    [
+     "assistant",
+     "4 jobs you applied for"
+    ]
+   ],
+   "checks": {
+    "mentions": [
+     "applied"
+    ],
+    "avoids": [
+     "Read straight from",
+     "Applied:"
+    ],
+    "max_seconds": 90
+   }
+  },
+  {
+   "id": "plan-count",
+   "question": "how many jobs have I applied for?",
+   "checks": {
+    "matches": [
+     "^\\d+ jobs? you applied for"
+    ],
+    "avoids": [
+     "#"
+    ],
+    "max_seconds": 90
+   }
+  },
+  {
+   "id": "plan-follow-up-employer",
+   "question": "only Postbank",
+   "history": [
+    [
+     "user",
+     "applied jobs i.e company, job title, date of application"
+    ],
+    [
+     "assistant",
+     "4 jobs you applied for"
+    ]
+   ],
+   "checks": {
+    "mentions": [
+     "Postbank"
+    ],
+    "avoids": [
+     "APA Insurance",
+     "CIC Insurance"
+    ],
+    "max_seconds": 90
+   }
+  },
+  {
+   "id": "plan-stage-word",
+   "question": "any offers yet?",
+   "checks": {
+    "matches": [
+     "offers?"
+    ],
+    "avoids": [
+     "APA Insurance"
+    ],
+    "max_seconds": 90
+   }
+  },
+  {
+   "id": "plan-soonest-limit",
+   "question": "give me the 3 jobs closing soonest",
+   "checks": {
+    "matches": [
+     "first 3 of \\d+|^3 open jobs"
+    ],
+    "ids_exist": true,
+    "max_seconds": 90
+   }
+  },
+  {
+   "id": "plan-latest-one",
+   "question": "what's the latest job I applied for?",
+   "checks": {
+    "matches": [
+     "first 1 of \\d+"
+    ],
+    "max_seconds": 90
+   }
+  },
+  {
+   "id": "plan-by-employer",
+   "question": "applications grouped by company",
+   "checks": {
+    "matches": [
+     "by employer:"
+    ],
+    "max_seconds": 90
+   }
+  }
+ ]
+}

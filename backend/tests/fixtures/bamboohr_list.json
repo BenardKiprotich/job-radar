@@ -1,0 +1,67 @@
+{
+ "meta": {
+  "totalCount": 3
+ },
+ "result": [
+  {
+   "id": "303",
+   "jobOpeningName": "Analyst: Treasury Operations - Tanzania",
+   "departmentId": "19102",
+   "departmentLabel": "Treasury",
+   "employmentStatusLabel": "Full-Time Employee (FTE)- Hybrid",
+   "employmentType": null,
+   "location": {
+    "city": "Dar Es Salaam",
+    "state": null
+   },
+   "atsLocation": {
+    "country": null,
+    "state": null,
+    "province": null,
+    "city": null
+   },
+   "isRemote": null,
+   "locationType": "2"
+  },
+  {
+   "id": "333",
+   "jobOpeningName": "Principal: Fraud Risk",
+   "departmentId": "19660",
+   "departmentLabel": "Fraud Risk",
+   "employmentStatusLabel": "Full-Time Employee (FTE)- Hybrid",
+   "employmentType": null,
+   "location": {
+    "city": "Nairobi",
+    "state": "Nairobi"
+   },
+   "atsLocation": {
+    "country": null,
+    "state": null,
+    "province": null,
+    "city": null
+   },
+   "isRemote": null,
+   "locationType": "2"
+  },
+  {
+   "id": "342",
+   "jobOpeningName": "Graduate Trainee: Software Engineering - Kenya",
+   "departmentId": "19086",
+   "departmentLabel": "Software Engineering",
+   "employmentStatusLabel": "Fixed Term Contractor (FTC)- Hybrid",
+   "employmentType": null,
+   "location": {
+    "city": "Nairobi",
+    "state": "Nairobi"
+   },
+   "atsLocation": {
+    "country": null,
+    "state": null,
+    "province": null,
+    "city": null
+   },
+   "isRemote": null,
+   "locationType": "2"
+  }
+ ]
+}

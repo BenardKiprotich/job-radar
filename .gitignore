@@ -1,0 +1,21 @@
+.env
+.env.*
+!.env.example
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+logs/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+dist/
+.output/
+.tanstack/
+.nitro/
+.wrangler/
+.DS_Store
+# stale copies kept out of the published repository
+backend/.github/
+backend/docker-compose.yml
+frontend/AGENTS.md

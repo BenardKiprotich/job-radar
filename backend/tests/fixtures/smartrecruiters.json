@@ -1,0 +1,25 @@
+{
+  "_note": "HAND-WRITTEN from SmartRecruiters' documented postings API shape, not captured live.",
+  "offset": 0,
+  "limit": 100,
+  "totalFound": 2,
+  "content": [
+    {
+      "id": "744000012345678",
+      "name": "Platform Engineer",
+      "refNumber": "REF-1",
+      "releasedDate": "2026-10-03T09:30:00.000Z",
+      "location": {"city": "Nairobi", "country": "ke", "remote": false},
+      "department": {"id": "1", "label": "Engineering"},
+      "typeOfEmployment": {"id": "permanent", "label": "Full-time"},
+      "ref": "https://api.smartrecruiters.com/v1/companies/acme/postings/744000012345678"
+    },
+    {
+      "id": "744000087654321",
+      "name": "Support Specialist",
+      "releasedDate": "2026-10-04T12:00:00.000Z",
+      "location": {"city": "Remote", "country": "ke", "remote": true},
+      "typeOfEmployment": {"id": "contract", "label": "Contract"}
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+@import "tailwindcss" source(none);
+@source "../src";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --font-sans: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-success: var(--success);
+  --color-warning: var(--warning);
+  --color-info: var(--info);
+  --color-primary-tint: var(--primary-tint);
+  --color-success-tint: var(--success-tint);
+  --color-warning-tint: var(--warning-tint);
+  --color-danger-tint: var(--danger-tint);
+  --color-info-tint: var(--info-tint);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-surface: var(--surface);
+}
+
+:root {
+  --radius: 0.5rem;
+  --background: oklch(0.16 0.012 160);
+  --surface: oklch(0.19 0.014 160);
+  --foreground: oklch(0.95 0.01 150);
+  --card: oklch(0.205 0.014 160);
+  --card-foreground: oklch(0.95 0.01 150);
+  --popover: oklch(0.22 0.015 160);
+  --popover-foreground: oklch(0.95 0.01 150);
+  --primary: oklch(0.87 0.2 135);
+  --primary-foreground: oklch(0.18 0.03 140);
+  --secondary: oklch(0.26 0.015 160);
+  --secondary-foreground: oklch(0.92 0.01 150);
+  --muted: oklch(0.24 0.012 160);
+  --muted-foreground: oklch(0.72 0.02 155);
+  --accent: oklch(0.28 0.03 150);
+  --accent-foreground: oklch(0.95 0.01 150);
+  --destructive: oklch(0.66 0.21 25);
+  --destructive-foreground: oklch(0.98 0 0);
+  --success: oklch(0.78 0.17 150);
+  --warning: oklch(0.82 0.16 80);
+  --info: oklch(0.78 0.1 235);
+  --border: oklch(0.3 0.015 160);
+  --input: oklch(0.3 0.015 160);
+  --ring: oklch(0.87 0.2 135);
+  --glow:
+    0 0 0 1px color-mix(in oklab, var(--primary) 35%, transparent),
+    0 10px 40px -12px color-mix(in oklab, var(--primary) 45%, transparent);
+}
+
+/* Soft backgrounds for badges, callouts and stat cards: the semantic colour over the card surface. */
+:root,
+html.light {
+  --primary-tint: color-mix(in oklab, var(--primary) 14%, var(--card));
+  --success-tint: color-mix(in oklab, var(--success) 14%, var(--card));
+  --warning-tint: color-mix(in oklab, var(--warning) 14%, var(--card));
+  --danger-tint: color-mix(in oklab, var(--destructive) 14%, var(--card));
+  --info-tint: color-mix(in oklab, var(--info) 14%, var(--card));
+}
+
+/* Light theme: same tokens, inverted. Applied with <html class="light">. */
+html.light {
+  --background: oklch(0.985 0.004 150);
+  --surface: oklch(0.97 0.006 150);
+  --foreground: oklch(0.22 0.02 160);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.22 0.02 160);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.22 0.02 160);
+  --primary: oklch(0.52 0.17 145);
+  --primary-foreground: oklch(0.99 0 0);
+  --secondary: oklch(0.94 0.008 150);
+  --secondary-foreground: oklch(0.25 0.02 160);
+  --muted: oklch(0.95 0.006 150);
+  --muted-foreground: oklch(0.45 0.02 155);
+  --accent: oklch(0.92 0.02 150);
+  --accent-foreground: oklch(0.22 0.02 160);
+  --destructive: oklch(0.55 0.21 25);
+  --success: oklch(0.5 0.15 150);
+  --warning: oklch(0.55 0.15 70);
+  --info: oklch(0.5 0.1 240);
+  --border: oklch(0.88 0.01 155);
+  --input: oklch(0.86 0.01 155);
+  --ring: oklch(0.52 0.17 145);
+}
+
+@layer base {
+  /* Desktop screens get a slightly larger root size so text and spacing are not cramped. */
+  @media (min-width: 1280px) {
+    html {
+      font-size: 106.25%;
+    }
+  }
+  * {
+    border-color: var(--color-border);
+  }
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    background-image: radial-gradient(
+      ellipse 80% 40% at 50% -10%,
+      color-mix(in oklab, var(--primary) 7%, transparent),
+      transparent
+    );
+    background-attachment: fixed;
+  }
+  th,
+  td,
+  .tabular {
+    font-variant-numeric: tabular-nums;
+  }
+  ::selection {
+    background: color-mix(in oklab, var(--primary) 40%, transparent);
+  }
+}
+
+/* The signature small-caps label: table headers, card labels, nav group titles. */
+@utility eyebrow {
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--muted-foreground);
+}
+
+@utility shadow-glow {
+  box-shadow: var(--glow);
+}
+
+@utility radar-ping {
+  animation: radar 2.4s cubic-bezier(0, 0, 0.2, 1) infinite;
+}
+
+@keyframes radar {
+  0% {
+    transform: scale(1);
+    opacity: 0.7;
+  }
+  100% {
+    transform: scale(2.6);
+    opacity: 0;
+  }
+}

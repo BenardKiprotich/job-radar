@@ -1,0 +1,65 @@
+{
+ "requisitionList": [
+  {
+   "hotJob": true,
+   "addedToJobCart": false,
+   "draft": false,
+   "alreadyAppliedOn": false,
+   "toReApply": false,
+   "jobId": "38118",
+   "contestNo": "26000068",
+   "column": [
+    "Accounts Assistant (4 months Fixed Term Contract)",
+    "[\"Kenya-Nairobi\"]",
+    "05-10-2026"
+   ],
+   "linkedColumn": 0,
+   "locationsColumns": [
+    1
+   ]
+  },
+  {
+   "hotJob": true,
+   "addedToJobCart": false,
+   "draft": false,
+   "alreadyAppliedOn": false,
+   "toReApply": false,
+   "jobId": "38119",
+   "contestNo": "26000069",
+   "column": [
+    "Assistant Finance Manager - BAM",
+    "[\"Kenya-Nairobi\"]",
+    "05-10-2026"
+   ],
+   "linkedColumn": 0,
+   "locationsColumns": [
+    1
+   ]
+  },
+  {
+   "hotJob": true,
+   "addedToJobCart": false,
+   "draft": false,
+   "alreadyAppliedOn": false,
+   "toReApply": false,
+   "jobId": "38058",
+   "contestNo": "26000066",
+   "column": [
+    "Cyber Security Specialist",
+    "[\"Multiple Locations\"]",
+    "01-10-2026"
+   ],
+   "linkedColumn": 0,
+   "locationsColumns": [
+    1
+   ]
+  }
+ ],
+ "pagingData": {
+  "currentPageNo": 1,
+  "pageSize": 25,
+  "totalCount": 3
+ },
+ "queryString": "f=null&s=3|D&a=null&multiline=false",
+ "careerSectionUnAvailable": false
+}

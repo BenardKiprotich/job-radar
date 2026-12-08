@@ -1,0 +1,41 @@
+{
+ "jobPostingInfo": {
+  "id": "445de65d327d1000a42571792eaa0000",
+  "title": "Solution Analyst",
+  "jobDescription": "<h3><b>Empowering Africa\u2019s tomorrow, together\u2026one story at a time.</b></h3><div><div><div><div><p></p><p>With over 100 years of rich history and strongly positioned as a local bank with regional and international expertise, a career with our family offers the opportunity to be part of this exciting growth journey, to reset our future and shape our destiny as a proudly African group.</p></div></div></div></div><p><b><br />Belonging at Absa</b></p><p><i>Absa is committed to creating an inclusive workplace where everyone can thrive. We are an equal opportunity employer and welcome applications from suitably qualified individuals from diverse backgrounds. In support of our Diversity, Equity, Inclusion and Belonging (DEIB) commitments and Employment Equity objectives, preference may be given to candidates from underrepresented designated groups, including persons with disabilities. We encoura",
+  "location": "Randburg",
+  "postedOn": "Posted Today",
+  "startDate": "2026-10-12",
+  "timeType": "Full time",
+  "jobReqId": "R-15991764",
+  "jobPostingId": "Solution-Analyst_R-15991764-2",
+  "jobPostingSiteId": "ABSAcareersite",
+  "country": {
+   "descriptor": "South Africa",
+   "id": "4db3c26940b944919b83612cc1193eed"
+  },
+  "canApply": true,
+  "posted": true,
+  "includeResumeParsing": true,
+  "jobRequisitionLocation": {
+   "descriptor": "Absa 270 Republic Road",
+   "country": {
+    "descriptor": "South Africa",
+    "id": "4db3c26940b944919b83612cc1193eed",
+    "alpha2Code": "ZA"
+   }
+  },
+  "remoteType": "Hybrid",
+  "externalUrl": "https://absa.wd3.myworkdayjobs.com/ABSAcareersite/job/Randburg/Solution-Analyst_R-15991764-2",
+  "questionnaireId": "3ace38f7d9e8100074accf7ec1cb0000",
+  "timeLeftToApply": "6 days left to apply",
+  "endDate": "2026-10-19",
+  "jobPostingEndDateAsText": "End Date: October 19, 2026"
+ },
+ "hiringOrganization": {
+  "name": "1001 Absa Bank",
+  "url": ""
+ },
+ "similarJobs": [],
+ "userAuthenticated": false
+}

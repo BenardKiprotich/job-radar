@@ -1,0 +1,42 @@
+# Example scheduler: runs the ingestion CLI twice a day against the hosted database.
+# Required repository secret: JOBRADAR_DATABASE_URL
+#   (e.g. postgresql+psycopg://user:pass@host/db?sslmode=require from Neon or Supabase)
+name: ingest
+
+on:
+  schedule:
+    - cron: "0 5 * * *"   # 05:00 UTC
+    - cron: "0 17 * * *"  # 17:00 UTC
+  workflow_dispatch: {}   # manual "Run workflow" button
+
+concurrency:
+  group: ingest
+  cancel-in-progress: false
+
+jobs:
+  ingest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    defaults:
+      run:
+        working-directory: backend
+    env:
+      JOBRADAR_DATABASE_URL: ${{ secrets.JOBRADAR_DATABASE_URL }}
+      JOBRADAR_LOG_FORMAT: console
+      JOBRADAR_SCRAPE_USER_AGENT: "JobRadarBot/0.1 (+https://github.com/${{ github.repository }})"
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: astral-sh/setup-uv@v5
+        with:
+          enable-cache: true
+          cache-dependency-glob: backend/uv.lock
+
+      - name: Install dependencies
+        run: uv sync --frozen --no-dev
+
+      - name: Apply database migrations
+        run: uv run alembic upgrade head
+
+      - name: Ingest jobs
+        run: uv run python -m job_radar.cli ingest
